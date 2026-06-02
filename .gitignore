@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets — never commit
+.env
+
+# Generated artifacts (rebuilt by build_store.py)
+chroma_db/
+downloads/
+data/
+
+# Editor
+.vscode/
